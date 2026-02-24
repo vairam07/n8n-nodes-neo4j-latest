@@ -1,0 +1,9 @@
+credentials/**/*.ts
+nodes/**/*.ts
+**/*.map
+.eslintrc.js
+.prettierrc.js
+gulpfile.js
+tsconfig.json
+src/
+test/
